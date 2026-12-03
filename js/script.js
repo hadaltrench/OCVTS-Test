@@ -1,3 +1,8 @@
+// i will be entirely honest 
+// i could not retain any javascript to ever exist
+// this coding is just not real i cant see it
+// there's literaly nothing there
+
 // PET STATS
 let hunger = 50;
 let happiness = 50;

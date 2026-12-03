@@ -24,6 +24,7 @@ align-content: center;
 }
 
 #petFace {
+color: crimson;
 font-size: 100px;
 padding-bottom: 50px;
 }
@@ -45,6 +46,6 @@ cursor: crosshair;
 }
 
 button:hover {
-background-color: #b2caff;
-border-color: blue;
+background-color: lightblue;
+border-color: royalblue;
 }
