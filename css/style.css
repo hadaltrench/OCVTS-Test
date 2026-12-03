@@ -1,0 +1,50 @@
+
+body {
+background-color: #e4b5a3;
+font-family: Verdana, Geneva, Tahoma, sans-serif;
+text-align: center;
+color: brown;
+}
+
+header {
+text-align: center;
+}
+
+.pet-container {
+background-color: antiquewhite;
+padding: 50px;
+width: 300px;
+margin-left: 750px;
+}
+
+.pet-screen {
+background-color: antiquewhite;
+padding: 20px;
+align-content: center;
+}
+
+#petFace {
+font-size: 100px;
+padding-bottom: 50px;
+}
+
+.stats {
+padding-bottom: 20px;
+}
+
+.buttons {
+align-items: center;
+}
+
+button {
+padding: 10px;
+border-color: crimson;
+background-color: #ffc8b2;
+border-radius: 10px;
+cursor: crosshair;
+}
+
+button:hover {
+background-color: #b2caff;
+border-color: blue;
+}
